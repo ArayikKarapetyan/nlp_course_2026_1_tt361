@@ -1,0 +1,34 @@
+Data: 5 students x 20 days = 100 rows
+
+PART 1: PARAMETER LEARNING
+
+Initial probability distribution P(M1)
+  P(M1=H) = 3/5 = 0.6000 (3/5)
+  P(M1=S) = 2/5 = 0.4000 (2/5)
+
+Transition matrix P(M2 | M1)  (counts of M1 -> M2 inside each student)
+          to H                 to S
+  from H  0.6545 (36/55)        0.3455 (19/55)      
+  from S  0.4500 (18/40)        0.5500 (22/40)      
+  counts: H->H: 36, H->S: 19, S->H: 18, S->S: 22
+
+Emission matrix P(C | M)
+          R                    G                    B                    
+  H (n=57) 0.7193 (41/57)       0.2807 (16/57)       0.0000 (0/57)        
+  S (n=43) 0.0000 (0/43)        0.1395 (6/43)        0.8605 (37/43)       
+
+PART 2: TESTING THE MODEL  (observed colours: R, B, G)
+
+  {H,H,H}: 0.6000 x 0.7193 x 0.6545 x 0.0000 x 0.6545 x 0.2807 = 0.000000
+  {H,H,S}: 0.6000 x 0.7193 x 0.6545 x 0.0000 x 0.3455 x 0.1395 = 0.000000
+  {H,S,H}: 0.6000 x 0.7193 x 0.3455 x 0.8605 x 0.4500 x 0.2807 = 0.016205
+  {H,S,S}: 0.6000 x 0.7193 x 0.3455 x 0.8605 x 0.5500 x 0.1395 = 0.009845
+  {S,H,H}: 0.4000 x 0.0000 x 0.4500 x 0.0000 x 0.6545 x 0.2807 = 0.000000
+  {S,H,S}: 0.4000 x 0.0000 x 0.4500 x 0.0000 x 0.3455 x 0.1395 = 0.000000
+  {S,S,H}: 0.4000 x 0.0000 x 0.5500 x 0.8605 x 0.4500 x 0.2807 = 0.000000
+  {S,S,S}: 0.4000 x 0.0000 x 0.5500 x 0.8605 x 0.5500 x 0.1395 = 0.000000
+
+Most likely mood sequence: {H,S,H}  P = 0.016205 (18204/1123375)
+Viterbi check:             {H,S,H}  P = 0.016205
+
+6 of 8 sequences have probability 0: in the data a Happy student never wears Blue and a Sad student never wears Red, so P(B|H) = P(R|S) = 0.
