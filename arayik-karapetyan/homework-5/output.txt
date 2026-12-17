@@ -1,0 +1,27 @@
+Trained on 1436 lines: 305 first words, 2190 first-order states, 7031 second-order states
+
+Initial P(w1): 'and' 0.090, 'i' 0.082, 'the' 0.057, 'but' 0.036, 'to' 0.035
+P(w | 'and'): 'i' 0.041, 'the' 0.041, 'then' 0.024, 'tell' 0.014, 'see' 0.014
+P(w | 'i'): 'dont' 0.054, 'was' 0.050, 'can' 0.047, 'have' 0.039, 'could' 0.036
+P(w | 'two', 'roads'): 'diverged' 1.000
+
+Generated poem, method A (cumulative probability):
+
+  then for the time being
+  dont you think it isnt grandsir stark distinctly
+  wentworth
+  may
+
+--- second run (seed 2) ---
+
+  too it makes it all the flowers
+  upon earth and still be cousins
+  whod marry her
+  he had halted too
+
+--- deterministic ---
+
+  and i
+  and i
+  and i
+  and i
