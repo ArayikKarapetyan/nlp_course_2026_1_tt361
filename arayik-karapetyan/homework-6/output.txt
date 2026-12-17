@@ -1,0 +1,37 @@
+Messages: 5572  (spam 747, ham 4825)
+Train: 4457  Test: 1115
+
+log P(spam) = -2.0086  (P = 0.1342)
+log P(ham)  = -0.1441  (P = 0.8658)
+Vocabulary size V = 7696
+Most common first words (spam): you (48), urgent (42), free (32), u (18), ur (13)
+Most common first words (ham): i (452), ok (102), no (86), sorry (83), hey (77)
+
+Test results (add-1 smoothing)
+  Accuracy : 0.9704   (always-ham baseline: 0.8664)
+  Spam precision 0.9915, recall 0.7852, F1 0.8764
+  Confusion matrix (rows = true, columns = predicted)
+             spam   ham
+    spam     117    32
+    ham        1   965
+
+Smoothing constant chosen on a validation split of the training data
+  alpha = 1.0   validation accuracy 0.9798  F1 0.9189
+  alpha = 0.5   validation accuracy 0.9809  F1 0.9238
+  alpha = 0.1   validation accuracy 0.9798  F1 0.9211
+  alpha = 0.05  validation accuracy 0.9742  F1 0.9021
+  alpha = 0.01  validation accuracy 0.9652  F1 0.8745
+  best alpha = 0.5 -> test accuracy 0.9740, spam precision 0.9918, recall 0.8121
+
+Example predictions (add-1 model)
+  spam  log P(spam|M)=  -73.91  log P(ham|M)=  -92.14  | Congratulations! You have won a FREE prize. Call now to claim
+  ham   log P(spam|M)=  -64.06  log P(ham|M)=  -54.50  | Are we still meeting for lunch tomorrow?
+  spam  log P(spam|M)=  -74.73  log P(ham|M)=  -83.06  | URGENT your account will be closed, reply YES to stop
+  ham   log P(spam|M)=  -80.63  log P(ham|M)=  -52.83  | ok i will call you when i get home
+
+Misclassified test messages: 33 (first 5)
+  true spam: FreeMsg Hey there darling it's been 3 week's now and no word back! I'd like some fun you u
+  true spam: Talk sexy!! Make new friends or fall in love in the worlds most discreet text dating servi
+  true spam: sexy sexy cum and text me im wet and warm and ready for some porn! u up for some fun? THIS
+  true ham : Madam,regret disturbance.might receive a reference check from DLF Premarica.kindly be info
+  true spam: Hi if ur lookin 4 saucy daytime fun wiv busty married woman Am free all next week Chat now
