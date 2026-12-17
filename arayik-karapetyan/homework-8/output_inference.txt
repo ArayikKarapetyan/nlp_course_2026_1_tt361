@@ -1,0 +1,41 @@
+Loaded model with 10 topics:
+  0: Sports (Hockey/Baseball)  (max, period, play, power, second, vancouver, motif, mhz)
+  1: Software & Technical Questions (know, person, people, problem, windows, like, software, moral)
+  2: Computers & Files (Windows/Disk) (use, problem, program, want, files, like, disk, time)
+  3: Christianity & Bible      (jesus, god, people, think, matthew, know, time, good)
+  4: Health & Medicine         (use, health, father, year, years, son, spirit, state)
+  5: Space & NASA              (space, nasa, shuttle, use, windows, like, data, com)
+  6: Mixed: Reviews & Israel   (good, excellent, new, think, missing, know, year, israel)
+  7: For Sale & Hardware Ads   (edu, thanks, like, know, mail, card, sale, video)
+  8: Politics & Armenian Genocide (people, armenian, armenians, turkish, government, genocide, soviet, killed)
+  9: Religion & Philosophy (Arguments) (argument, people, true, believe, like, know, example, think)
+
+Document: The new graphics card delivers amazing performance for gaming. The GPU can handle 4K resolution easi...
+  (10 words found in the model's dictionary)
+  Software & Technical Questions  42.8%   top words: know, person, people, problem, windows
+  For Sale & Hardware Ads    32.0%   top words: edu, thanks, like, know, mail
+  Space & NASA               21.8%   top words: space, nasa, shuttle, use, windows
+
+Document: Scientists discovered a new exoplanet orbiting a distant star in the habitable zone. The research te...
+  (8 words found in the model's dictionary)
+  Mixed: Reviews & Israel    70.2%   top words: good, excellent, new, think, missing
+  Politics & Armenian Genocide  24.7%   top words: people, armenian, armenians, turkish, government
+  Computers & Files (Windows/Disk)   0.8%   top words: use, problem, program, want, files
+
+Document: The basketball team won the championship after an incredible final game. The players celebrated with...
+  (9 words found in the model's dictionary)
+  Mixed: Reviews & Israel    83.1%   top words: good, excellent, new, think, missing
+  For Sale & Hardware Ads    12.5%   top words: edu, thanks, like, know, mail
+  Computers & Files (Windows/Disk)   0.7%   top words: use, problem, program, want, files
+
+Document: Congress passed a new bill regarding healthcare reform. The president is expected to sign the legisl...
+  (12 words found in the model's dictionary)
+  Politics & Armenian Genocide  73.9%   top words: people, armenian, armenians, turkish, government
+  Religion & Philosophy (Arguments)  13.8%   top words: argument, people, true, believe, like
+  Software & Technical Questions   9.3%   top words: know, person, people, problem, windows
+
+Document: I love cooking Italian food at home. Pasta carbonara and margherita pizza are my favorite dishes to ...
+  (5 words found in the model's dictionary)
+  Health & Medicine          47.9%   top words: use, health, father, year, years
+  Religion & Philosophy (Arguments)  44.8%   top words: argument, people, true, believe, like
+  Computers & Files (Windows/Disk)   1.2%   top words: use, problem, program, want, files

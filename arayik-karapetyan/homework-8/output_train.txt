@@ -1,0 +1,19 @@
+Documents: 1000
+Tokens after preprocessing: 80,249
+Vocabulary: 18,376 words -> 2,544 after filtering
+Empty documents after filtering (e.g. only quotes in the original): 30
+Saved models/lda_model and models/dictionary.gensim
+
+Discovered topics (top 15 words):
+  Topic 0: max, period, play, power, second, vancouver, motif, mhz, louis, scoring, chicago, like, pittsburgh, detroit, type
+  Topic 1: know, person, people, problem, windows, like, software, moral, question, yes, code, source, known, wrong, cable
+  Topic 2: use, problem, program, want, files, like, disk, time, thanks, need, windows, file, help, know, image
+  Topic 3: jesus, god, people, think, matthew, know, time, good, man, things, christian, said, says, day, david
+  Topic 4: use, health, father, year, years, son, spirit, state, car, medical, number, insurance, case, users, holy
+  Topic 5: space, nasa, shuttle, use, windows, like, data, com, scsi, chip, new, mission, launch, orbit, earth
+  Topic 6: good, excellent, new, think, missing, know, year, israel, like, cover, games, time, fair, issue, land
+  Topic 7: edu, thanks, like, know, mail, card, sale, video, people, time, let, info, bit, interested, version
+  Topic 8: people, armenian, armenians, turkish, government, genocide, soviet, killed, said, russian, war, turks, greek, muslim, world
+  Topic 9: argument, people, true, believe, like, know, example, think, way, said, god, good, truth, conclusion, better
+
+Learned alpha (topic prior): 0.040, 0.042, 0.068, 0.052, 0.053, 0.055, 0.048, 0.055, 0.045, 0.063
